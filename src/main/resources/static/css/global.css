@@ -1,0 +1,46 @@
+:root {
+  --primary: #588a22;
+  --secondary: #fff6e6;
+  --tertiary: #507d1c;
+  --accent: #2e312e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--primary);
+  color: var(--secondary);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: var(--tertiary);
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+h1 {
+  color: var(--secondary);
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
