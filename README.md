@@ -210,6 +210,14 @@ Ir a [Spring Initializr Web](https://start.spring.io)
 
 Acá configuramos el proyecto:
 
+1. Elegimos el tipo de proyecto, lenguaje, versión de Spring Boot, Metadata del proyecto, versión de Java.
+
+2. Seleccionamos las dependencias (Spring Boot Starters)
+
+3. Generamos el proyecto y descargamos el .zip
+
+4. Descomprimimos y obtenemos el proyecto listo para ser utilizado
+
 ![spring_initializr](screenshots/spring_initializr.png)
 
 #### O si utilizas IntelliJ:
