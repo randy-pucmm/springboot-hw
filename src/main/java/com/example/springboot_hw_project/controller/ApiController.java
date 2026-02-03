@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 
 /**
- * @RestController combina @Controller y @ResponseBody, pero no es compatible con Templates como Thymeleaf
+ * @RestController combina @Controller y @ResponseBody, y no es compatible con Template Engines como Thymeleaf
  * Todos los métodos retornan datos directamente (JSON, XML, texto) en lugar de vistas HTML
  */
 @RestController
@@ -24,7 +24,7 @@ public class ApiController {
     // GET http://localhost:8080/hello/randy
     @GetMapping("/hello/{nombre}")
     public String helloNombre(@PathVariable String nombre) {
-        return "¡Hola, " + nombre + " desde Spring Boot.";
+        return "¡Hola, " + nombre + " desde Spring Boot!";
     }
 
     // GET http://localhost:8080/saludar?nombre=randy
